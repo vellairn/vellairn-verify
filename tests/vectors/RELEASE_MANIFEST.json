@@ -1,0 +1,221 @@
+{
+  "product": "Vellairn Systems",
+  "suite": "VELLAIRN-VCNSA2",
+  "version": "3.5.0",
+  "algorithms": "100% ML-KEM-1024 + X25519 + RFC 8784 PPK (Epochs, Tickets, & 30s Trickle PCS) / ML-DSA-87 (PoHI, VoiceSeal, 2-of-N Ledger, & Transparency Log) / Dual-256-Bit Independent-Key Cascaded ChaCha20-Poly1305 + AES-256-GCM (4,096 B Metronome & PTT Voice) / FIDO2 WebAuthn PRF / AMD SEV-SNP P-384 + 384-Bit LAUNCH_DIGEST / SHA-512",
+  "sriStampedTags": 2,
+  "assetsCanonicalSha512": "789cfca0a224ec7a297797f068c97f0f567316d7df9041e615e6fcffa6dcd0f0ec279997c41c41220c3a1e413c70d5560fd41e12d305fd131a01a06984f7e986",
+  "postQuantumSignature": {
+    "domainContext": "VELLAIRN-RELEASE-V1",
+    "publicKeyBytes": 2592,
+    "publicKeyFingerprint": "0106d4dd3a2f53bd57bae60ab43dc9de",
+    "publicKeyUrl": "https://vellairn.com/.well-known/vellairn-pubkey.json",
+    "signatureBase64": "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",
+    "signatureBytes": 4627,
+    "signedPayload": "VELLAIRN-RELEASE-MANIFEST-V1|789cfca0a224ec7a297797f068c97f0f567316d7df9041e615e6fcffa6dcd0f0ec279997c41c41220c3a1e413c70d5560fd41e12d305fd131a01a06984f7e986",
+    "standard": "NIST-FIPS-204-ML-DSA-87"
+  },
+  "wasmRuntime": {
+    "path": "/assets/faraday_crypto_bg-D42uToo4.wasm",
+    "bytes": 1424782,
+    "sha256": "09cdd2648dcad8a6f8a7119920f5c969e34920a50d16ba48c3c67864ccebe3af",
+    "sri": "sha384-jTHef4nZt/ojIoDwJ71oQUW4YvMAG3g8swtHrEUjix7QJZB1eFr4SYGRj10xwRz8"
+  },
+  "assets": {
+    "/.well-known/pgp-key.txt": {
+      "bytes": 774,
+      "sha256": "2484442de8cb3f0d23142b708fdd1f1bc0647475912b1048cc0f7041f9b521b0",
+      "sri": "sha384-VDtloPcQcYaOZW2unPmd5bhVVyE8jPbTa1kCS7EqbMXLHd1jrjV20G6t2Aq5YvUc"
+    },
+    "/.well-known/security.txt": {
+      "bytes": 1184,
+      "sha256": "557c0d19b40d482fae98d8316868cf947312614a85513b2c8882f238ef66169b",
+      "sri": "sha384-QLzdEB1HJc0ubM4oZcepdPdAWXpvTMymtZRkGhxg0lFLvJoT2m4RlqPAvuWonLOV"
+    },
+    "/.well-known/vellairn-pubkey.json": {
+      "bytes": 3821,
+      "sha256": "527777df461257ab3c646e2ac591a5095aad9e903f9e9e2f0f948d402ac4c87b",
+      "sri": "sha384-e9TBnvKyR4ianXhpMV/6wzvYgnnOeFJzQwonvQVMLBZgcYaYvuvM08JMVjg9Gy9q"
+    },
+    "/.well-known/vellairn-sovereign-root.json": {
+      "bytes": 3935,
+      "sha256": "fc4cbcf24b48a3905a08efbcab2428f46370afba2a748727dd3ed872e5306079",
+      "sri": "sha384-O/pLHSj9JAKCQGceRndYBM4Yybiq0MBiZToRfOtsBWyEn5eL+Im5bC7IdUvEyA4b"
+    },
+    "/8f4c2e91b7a64d3e9c105f2a8b7d6e41.txt": {
+      "bytes": 33,
+      "sha256": "4fb29f8cc4c15e89c9864ab8c5d9c9db5eaa652d6202ee48b0a0fb0cedcfbaef",
+      "sri": "sha384-7PCzr7Kgbtig+MSGEohnaxz4xByOLQE1TTZdOV6RENw94lUkUhh2IFqa7awA7JqW"
+    },
+    "/assets/faraday_crypto_bg-D42uToo4.wasm": {
+      "bytes": 1424782,
+      "sha256": "09cdd2648dcad8a6f8a7119920f5c969e34920a50d16ba48c3c67864ccebe3af",
+      "sri": "sha384-jTHef4nZt/ojIoDwJ71oQUW4YvMAG3g8swtHrEUjix7QJZB1eFr4SYGRj10xwRz8"
+    },
+    "/assets/index-Br1Pr6FX.js": {
+      "bytes": 663132,
+      "sha256": "cecee81e015e31ce472d89d3e32fa1aae3915e77359cd7eada1be251fb55820f",
+      "sri": "sha384-KRiFcLFPfeywlBy5nVeAPCv+VFrbDjDUOG1+gEAS8LfeQD+B1M3nylkiYZN+6T/w"
+    },
+    "/assets/index-Cd_XkZCv.css": {
+      "bytes": 46613,
+      "sha256": "7c8abaea4480a84916b111bd82396a3bbc0bb601914eba2aa2f3a3465a9d0936",
+      "sri": "sha384-/pdEEI0RqavT6y/BCuNJSuGRGF/V+3Ls7Uy5dmdoJwQOio0PE36NFK9YnZ+9kSUI"
+    },
+    "/brand/orbital-horizon.png": {
+      "bytes": 2223929,
+      "sha256": "7a451f5b665b047a1f43a8c0d99cd6473c7c738a239365121290ca0f2aa90c76",
+      "sri": "sha384-0tAtkWb+2dtpvbpvDYI9bZzTFo3BGXHanHBYd6lU0H/F/6gvCw64MCYRAQNYVOFL"
+    },
+    "/brand/vellairn-lockup.svg": {
+      "bytes": 1291,
+      "sha256": "ea217f8535fd77b8abd218352855ff69a53bcdc7cbfafd8ecf887d464b3903ad",
+      "sri": "sha384-j0Xc2HkuymlhY0tmf/ueEHcVQDdmN3cvTlLHByBYt4oYFKEKR4ClAwyHa/U7W1MB"
+    },
+    "/brand/vellairn-logo-card.png": {
+      "bytes": 154254,
+      "sha256": "630ca8c0aaf3f03d6ce16db317261389418db144b975a1753e53853fedb6bcb2",
+      "sri": "sha384-Msee6YZMMxHJWvTtmyD8J5/FF5JsFTu86mW0XqLdi94y34Qq02RwRMLQTd/xhmc/"
+    },
+    "/brand/vellairn-mark.svg": {
+      "bytes": 259,
+      "sha256": "dd2b0124e03786249278728fce61f6d7a0b8ddce015feb996868ee0a756a7abd",
+      "sri": "sha384-g8FGpiTI0KLn56cvA7Z1Leseyy7815pYMAiOTAZqpJrXr2RepRNWZSdmoJLFl/aL"
+    },
+    "/brand/vellairn-wordmark.svg": {
+      "bytes": 1280,
+      "sha256": "510d50b9957ec32a2ce2dfd1b58ba1ac2af81b9a5aae73e8feb7f84742cd1270",
+      "sri": "sha384-RbKkSmUBev+H5IQCYn/85xLj1DS/UASTIGKRzKXzGbp7Rv5bSKV0pO1yq6cEqlvg"
+    },
+    "/diligence/index.html": {
+      "bytes": 36584,
+      "sha256": "27a9f98c97d4102c647913860cb840fc9dbc8a439a5024bc5d4ed7c4190cff69",
+      "sri": "sha384-7Tg3I/M1ZORksQAkrHksgTiy2Qedq+FsZcpgOWvjFV8oDjvmGJsV07uMx6W7kYQN"
+    },
+    "/docs/VELLAIRN_Executive_Quick_Start_Guide_v3.5.pdf": {
+      "bytes": 275357,
+      "sha256": "7016cad348274436cb5b422675a7b543bcfe5a2b403402aa570e90c6b9b90f17",
+      "sri": "sha384-0NlT17SiEkofIrER19mwsli4WHyYT+NdYPS6CFhLKOeJ+BlFJDRynqSF7jtuewYf"
+    },
+    "/docs/VELLAIRN_GRC_Zero_Data_Procurement_Packet_v3.5.pdf": {
+      "bytes": 565822,
+      "sha256": "038db17d339b8bdc99f6819374d4f330fbdc00f217055dce3073ca1f1b9465fc",
+      "sri": "sha384-Lg8QqfVSl63GHa3QKddgusaKU6j1QAE9LUjKLA3W2nbz6wgshMPE5WAug/spcwvS"
+    },
+    "/favicon.svg": {
+      "bytes": 354,
+      "sha256": "8bb356446598c816a53a40ea1cba0fc95cc186e66cf684a2f656aa401db589a9",
+      "sri": "sha384-4kmLxzkVi0pVDWGSoOlRl0Np1LTtRzWMLHuJeUd+mQJ766rzQO4ALPYJNwVWadfV"
+    },
+    "/fintech/index.html": {
+      "bytes": 22745,
+      "sha256": "545a0ac6df23f66db858ba36bc9ee74ba2d4337a5dd10c3cf57fc060b2e087d0",
+      "sri": "sha384-GD6bGi2rXeUIBTTwhZff21JizZBrdse+6VGp/I5rtrbyCTmlzqknCOGOVG1B32OV"
+    },
+    "/fonts/geist-latin.woff2": {
+      "bytes": 29288,
+      "sha256": "9b6f5ff45b278c744b5f379a2c4ecbaf858a842b8eaf82ac8d21b699ca16c608",
+      "sri": "sha384-OSIQlMRIMTQcbhQ1R3cHEAwDFNGIsrH8v7mx+UaOjb9Pjeham/sns0XPy1us9d9y"
+    },
+    "/fonts/geist-mono-latin.woff2": {
+      "bytes": 23108,
+      "sha256": "5f3d6ad60f29d6cb708414ec6887163d63bf197377ef5417d2483ff31ace6c3b",
+      "sri": "sha384-RJgqSOPiOwZcXlc5AzoU9G8EG4EZhJWcv4AHDgN3xertWbG19sM+6meY/20tx7D2"
+    },
+    "/fonts/newsreader-italic.woff2": {
+      "bytes": 63568,
+      "sha256": "59b604f5a5873b2521c5aeb66adef73b5453ba1263d9068be1004e8fec5d7b5a",
+      "sri": "sha384-LcTWpfmEMib3FOFrU2aKQmCGaR9x1mBwIG//81mpxCI8ej09rnDD2rPYZcSNbAgp"
+    },
+    "/fonts/newsreader-upright.woff2": {
+      "bytes": 57748,
+      "sha256": "83d4cc4d3e1e9881e30be900827ca6edeeec6911ebbe2ab7b4494b3dcf7930f5",
+      "sri": "sha384-9mTgV7CxFSBHKPYVVUJtnrKNT2dnyJ9QNQxzDt9syoWK2awVhnz5LSUNb/nf0k+R"
+    },
+    "/formal/verify_protocol.py": {
+      "bytes": 66334,
+      "sha256": "7967e36bc7d843bcad94e05c869991140877cfa1dbe4d3c68822777a47f9a179",
+      "sri": "sha384-pYyVEjmwujWyxHKxI+utzENGSwaMCMksynxdTmAQ5tgFSrldxruCTuZ7LOtH+Xxz"
+    },
+    "/index.html": {
+      "bytes": 28892,
+      "sha256": "a5338d4fd30ec7968a6ea57c9c0c0014ea3a7aba478dc32305d9d4652212ef54",
+      "sri": "sha384-WQAkmTO6VpGDw+C/+VeNnR/Rm0dKVcLa8qQfg6Pi4Q3Vv0kF4G1kqJ0vTMO4Rqtq"
+    },
+    "/legal/index.html": {
+      "bytes": 13904,
+      "sha256": "8143fd6e50e66f8d7b4181d22b664695666476642d0ff3bf260db94d7d03917c",
+      "sri": "sha384-5h5UXP3QNfnflxQR6Vk9AdAVGJLPA7qcDMXGJhS66HvshNJHzAXm8y7Vjd/TA+y9"
+    },
+    "/llms-full.txt": {
+      "bytes": 22591,
+      "sha256": "d35439d94e0150152e27db56a26564f474a7910292d1b946f1fc5aae1026e1a7",
+      "sri": "sha384-uccOTA7avbtcaG5SpkZtSFNb63ajgfav3Bx+n1ITjn/QT4v0PS74jF+r6YkQRDfT"
+    },
+    "/llms.txt": {
+      "bytes": 10144,
+      "sha256": "aecdcdd7e3b99aa8ca2f5e70e2ec49126b82780f15a3977f8134c7cb5745b8e2",
+      "sri": "sha384-Y9k9USld7Nx5YvEsVc3H64ChlDT9MR/hxGr0TEVVmhtkITuM8fZV1/EOr+vmRT/J"
+    },
+    "/og.jpg": {
+      "bytes": 49945,
+      "sha256": "6573c1dabe832431325bcc39e716c1ba16004be8be84c7aee77a772fa72e89b1",
+      "sri": "sha384-2qx+moW+8WiTx2ayRGCGFEFxSaIOpiu3hH69469furaIE/pABmK+PAAuWtgOvdeJ"
+    },
+    "/photos/hero-command.jpg": {
+      "bytes": 528005,
+      "sha256": "ecbb913fbe9b41a23117e18f6c671733fdb493252be65b89c8ff1a05a81f184f",
+      "sri": "sha384-vZJiDuvy4mlzzO+d2Ed6onxXv6LaxlIB2Fh4cZMBUvobuS3T32ErWy6pdcuvFHmd"
+    },
+    "/photos/hero-scif.jpg": {
+      "bytes": 112195,
+      "sha256": "5ff86b704a90f953d924dfb4fdfc4e6c525765f51f37a4d60d47b9889a800cc6",
+      "sri": "sha384-q0QaE8kBFG6vXEbOR+dsLTyH11cYIvPXLLL8wjSTkWvss82jyePehxaaN2bnmJO3"
+    },
+    "/photos/pelican-kit.jpg": {
+      "bytes": 343670,
+      "sha256": "036453b02497f5bcb0d8d7ad0ec5d9381af7edb52adf5aeb442e83db1621e18f",
+      "sri": "sha384-EZkc7FNDQWEGkRVTdPFkmmQ3gTtRWV8Cqkefckiv9PwQoheMO3J1crC3hLd74KTZ"
+    },
+    "/photos/scene-breach.jpg": {
+      "bytes": 286648,
+      "sha256": "6efba92be3dd4e435693e33ca4a69d9c0f4f4d23c4a8ad5ce021cfdf78fee981",
+      "sri": "sha384-f2ZKDI0jx3cCtEeu1KgomN6C1MyMYE4MlQoPVstMpJUGXO06Y7tmatf/ukLmj5Z0"
+    },
+    "/photos/scene-counsel.jpg": {
+      "bytes": 239910,
+      "sha256": "a8913f8a5c147e1448e04e643db6c8da9ee7cb240c5d23dff65e911fa7a96321",
+      "sri": "sha384-cK+K+Z8rHM3vlfdkApOGr5ivqmhpX4A9s78dZm14bWmRnOTGcaoYmt3oSAA2qQaB"
+    },
+    "/photos/scene-relays.jpg": {
+      "bytes": 242982,
+      "sha256": "d1a21a5409f90ec6a87609697066e6984f31982a52c7c082791ae488d26ed114",
+      "sri": "sha384-ZXEmFJzD48QUAXlcjAreICVlJ9T/qN0Mo3Rr8g/07XElmQfjAARSgvc5ep43pQx4"
+    },
+    "/privacy/index.html": {
+      "bytes": 15579,
+      "sha256": "094f4b303cd3ee6de4888374c4985c214471b1edee39b586f4e92a149f8850fb",
+      "sri": "sha384-EITt7OYFLqd1aEikq+sc1TqCiKUzITnSM9GDscHnGaa1/qlkmnzp0LeWm8cON9gt"
+    },
+    "/robots.txt": {
+      "bytes": 1190,
+      "sha256": "bf0d25287f353513139dffab9c45d3c7ed3a483daf26c0274fe2d09b903b97b4",
+      "sri": "sha384-laYpmYKGjSlvOO3Q5oQ0bk4UeiSkwIYv1eDvAUsfeO6WrlYiM3UTioYCQ/mBX3N5"
+    },
+    "/sitemap.xml": {
+      "bytes": 2366,
+      "sha256": "3260375051d05298830ffcbe45df365d9100b83ae72ec247bfed7a5019e2658a",
+      "sri": "sha384-txxHt0UvbQDjTKW00fifCLkRvokIfvgw0n43LGPIUcWbxH/5Q2ZsHk+olDePnMzA"
+    },
+    "/terms/index.html": {
+      "bytes": 12472,
+      "sha256": "44196d84c7f9d9be0dc245170ff575634c91ac07192f0ce4976181962b890e62",
+      "sri": "sha384-fNqD3rbkKdS/uii8HjoPM4/QVtRPfxvTJF6croq1MAlV6Cwnpv/WoT/5EsbgRXg4"
+    },
+    "/videos/hero-loop.mp4": {
+      "bytes": 794553,
+      "sha256": "5a8b3cc17f0e211169fbafea78e80f7ddc71e2c7d81cefffd85fedda1e732062",
+      "sri": "sha384-x3eKASuKmQmyqVfxltgKNGXLQaYiqoYdcyyZXcG0dD7I9dAeixCF2Dd93jFwA40n"
+    }
+  }
+}
