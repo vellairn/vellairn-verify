@@ -18,7 +18,14 @@ tool tells you what holds and what does not.
   accepts valid artifacts and rejects tampered ones.
 
 Created by Matthew Moser, Founder & Principal Systems Architect,
-Vellairn Systems (https://vellairn.com).
+Vellairn Systems (https://vellairn.com). U.S. Patent Pending.
+Correspondence: 447 Broadway, 2nd FL, Suite 978, New York, NY 10013.
+
+- Platform & Live CONUS Silicon Telemetry: https://vellairn.com/
+- Vendor Due Diligence & Cryptographic SBOM: https://vellairn.com/diligence/
+- Fintech & Financial Institution Brief: https://vellairn.com/fintech/
+- Defense Industrial Base & SCIF Enclave Brief: https://vellairn.com/defense/
+- Vellairn AgentGate AI & MCP Capability Firewall: https://vellairn.com/agentgate/
 
 ## Build
 
